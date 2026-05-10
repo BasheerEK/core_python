@@ -1,0 +1,15 @@
+1.High-level
+2.Compiler:- It is used to convert high-level language into low-level machine language entire program at once.
+  Interpreter:- It is also used to convert high-level language into low-level machine language but it is line by line      		execution during runtime.
+3.Source Code: This is the original set of instructions written by a programmer using a high-level programming language.
+  Object Code: This is the intermediate version of a program produced when a compiler translates source code into machine 	       language.
+  Executable File: This is the final, ready-to-run product.
+4.SDLC(Software Development Life Cycle):
+  It has 7 stages:-
+	1)Requirement Analysis: It is the planning stage , where the requirements are gathered by doing interviews or 			feasibility study or etc.. and decides the duration , budget and things for completing the project.
+	2)Defining: Translate high-level needs into detailed requirements. Document everything in a Software Requirement 		Specification (SRS) document, which serves as a contract between developers and stakeholders.
+	3)Designing: Create High-Level Design (HLD) for system architecture and Low-Level Design (LLD) for component 			logic. Design user interfaces (UI/UX), data models, and database structures.
+	4)Development: Developers write code, perform code reviews, and conduct unit testing to verify individual 			components. Version control systems (like Git) are used to manage code changes.
+	5)Testing: Conduct unit, integration, system, performance, and user acceptance testing (UAT). Identify bugs, log 		them, and verify fixes.
+	6)Deployment: Set up the production environment. Deploy the software, potentially in phases or using continuous 		deployment (CI/CD) pipelines to minimize risk.
+	7)Maintenance: Monitor system performance, fix post-release bugs, apply patches, and update the software to 			support new requirements or technologies.
