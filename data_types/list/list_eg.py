@@ -47,7 +47,7 @@ lst=[1,2,3,4,2,"red","blue","green"]
 # print(picnic_bags[2][1])
 # print(picnic_bags[2][0])
 
-#Reversed nested list
+#Reversed list
 numbers=[12,45,3,67,23]
 numbers.reverse()
 largest=max(numbers)
